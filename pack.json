@@ -1,0 +1,17 @@
+{
+  "id": "channel-ads",
+  "name": "渠道广告运营助手（Channel Ads）",
+  "version": "0.1.0",
+  "updatedAt": "2026-12-15T12:00:00.000Z",
+  "description": "渠道广告运营助手（Amazon PPC / Google Shopping / Advertising Packages / OpenAI Ads）——对齐 RetailTantra 广告类 SKU（草稿 v0.1）",
+  "entries": [
+    {
+      "id": "skill",
+      "title": "渠道广告运营助手（Channel Ads）",
+      "file": "SKILL.md",
+      "tags": [
+        "channel-ads"
+      ]
+    }
+  ]
+}
